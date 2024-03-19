@@ -1,1 +1,1 @@
-Welcome to the kingdom-keys wiki!
+Welcome to the kingdom-code wiki!
